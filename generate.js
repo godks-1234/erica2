@@ -35,7 +35,6 @@ export default async function handler(req, res) {
       config: {
         responseMimeType: "application/json",
         responseSchema: {
-          type: "OBJECT",
           properties: {
             timetable: {
               type: "ARRAY",
